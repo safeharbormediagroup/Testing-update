@@ -1,6 +1,6 @@
 # Testing-update
 
-48 hours pre production 
+49 hours 22 min pre production 
 
 RAVEN RUG AGUA 3 — TESTING UPDATE 🐦‍⬛
 
@@ -30,8 +30,10 @@ Two reports identified certain aspects as difficulties but were purposely sustai
 
 25 testers. Two reports. Zero bugs reported.
 
-We are 48 hours before applying for production access
+We are 49 hours  22 min before applying for production access
 
 Testing is great
 
 It’s up from here. 🔥
+
+6471210
