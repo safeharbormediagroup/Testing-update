@@ -37,3 +37,12 @@ Testing is great
 It’s up from here. 🔥
 
 a6471210m
+
+** currently taking a luxurious 7 day vacation 
+
+brb 
+
+happy bday K
+swag 
+
+12451212
