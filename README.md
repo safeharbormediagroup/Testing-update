@@ -36,6 +36,14 @@ Testing is great
 
 It’s up from here. 🔥
 
+All "initial" testing has passed and we now being handed production passes 
+
+more updates soon 
+
+thanks everyone 
+
+12/23/559/2026 am
+
 a6471210m
 
 
