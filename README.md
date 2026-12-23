@@ -36,7 +36,7 @@ Testing is great
 
 It’s up from here. 🔥
 
-All "initial" testing has passed and we now being handed production passes 
+All "initial" testing has passed and we are now being handed production passes 
 
 more updates soon 
 
