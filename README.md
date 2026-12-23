@@ -38,10 +38,5 @@ It’s up from here. 🔥
 
 a6471210m
 
-Hawaii Birthday Week was great
-
-All testing has passed 
-
-thanks 
 
 
